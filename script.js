@@ -189,7 +189,6 @@ $('#openBtn').addEventListener('click', () => {
   $('#gate').classList.add('open');
   document.body.classList.remove('locked');
   setTimeout(() => $('#gate').remove(), 1900);
-  bgm.volume = 0.6;
   const pr = bgm.play(); if (pr) pr.catch(() => {});
   document.querySelectorAll('#hero .reveal').forEach(el => setTimeout(() => el.classList.add('in'), 500));
 });
